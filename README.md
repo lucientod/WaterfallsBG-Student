@@ -1,7 +1,7 @@
 # 🏞️ WaterfallsBG – Explore the Beauty of Bulgarian Waterfalls
 
 A simple React app that showcases some of the most beautiful waterfalls in Bulgaria.  
-Built with love for nature and code 🇧🇬❤️
+Built with love for nature and code 🇧🇬
 
 ## 🌟 Features
 
@@ -38,7 +38,7 @@ Allow user submissions (suggest a waterfall)
 Progressive Web App (PWA) support
 
 👤 Author:
-Made by ❤️ by Lucien Todorov
+Made by Lucien Todorov
 
 📝 License
 This project is open-source and available under the MIT License.
